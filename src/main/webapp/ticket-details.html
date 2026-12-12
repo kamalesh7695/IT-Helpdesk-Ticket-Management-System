@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ticket Details - IT Helpdesk</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="card">
+        <h1>Ticket Details</h1>
+        <p>Complete information about your IT support request.</p>
+    </div>
+
+    <div class="card">
+        <h2>Ticket Information</h2>
+
+        <p><strong>Ticket ID:</strong> 1</p>
+        <p><strong>Subject:</strong> Laptop keyboard not working</p>
+        <p><strong>Category:</strong> Hardware</p>
+        <p><strong>Description:</strong> Some keys on my laptop keyboard are not working properly.</p>
+        <p><strong>Priority:</strong> HIGH</p>
+        <p><strong>Status:</strong> IN_PROGRESS</p>
+        <p><strong>Assigned To:</strong> Priya Sharma</p>
+        <p><strong>Created Date:</strong> Sample ticket</p>
+    </div>
+
+    <div class="card">
+        <h2>Comments</h2>
+
+        <div class="form-group">
+            <p><strong>Rahul Sharma (Support Staff):</strong></p>
+            <p>We have received your request. Our IT team is checking the keyboard issue.</p>
+        </div>
+
+        <form action="ticket/comment"
+              method="POST"
+              onsubmit="return validateForm(this)">
+
+            <input type="hidden" name="ticketId" value="1">
+
+            <div class="form-group">
+                <label for="comment">Add a Comment</label>
+                <textarea id="comment"
+                          name="commentText"
+                          rows="4"
+                          placeholder="Write your comment..."
+                          required></textarea>
+            </div>
+
+            <button type="submit" class="btn">
+                Submit Comment
+            </button>
+        </form>
+    </div>
+
+    <div class="card">
+        <h2>Ticket History</h2>
+
+        <p><strong>Previous Status:</strong> OPEN</p>
+        <p><strong>Current Status:</strong> IN_PROGRESS</p>
+        <p><strong>Assigned Support Staff:</strong> Priya Sharma</p>
+        <p><strong>Change Note:</strong> Ticket assigned to support staff and work started.</p>
+    </div>
+
+    <div class="card">
+        <a href="my-tickets.html">Back to My Tickets</a>
+        <br><br>
+        <a href="employee-dashboard.html">Back to Dashboard</a>
+    </div>
+
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

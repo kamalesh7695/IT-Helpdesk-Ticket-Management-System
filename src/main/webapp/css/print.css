@@ -1,0 +1,11 @@
+/* Print-friendly views for ticket and report pages */
+@media print {
+  body { background: #fff !important; color: #000 !important; font-size: 10.5pt; }
+  .sidebar, .navbar, .site-header, .site-footer, .no-print, button, .btn, .pagination, .report-toolbar { display: none !important; }
+  main, .main-content, .content-wrapper { width: 100% !important; max-width: none !important; margin: 0 !important; padding: 0 !important; }
+  .card, .ticket-detail-card, .ticket-meta-card, .report-panel { box-shadow: none !important; border: 1px solid #aaa !important; break-inside: avoid; }
+  a { color: #000 !important; text-decoration: none !important; }
+  table { width: 100% !important; border-collapse: collapse !important; }
+  th, td { border: 1px solid #999 !important; padding: .35rem !important; }
+  @page { margin: 15mm; }
+}

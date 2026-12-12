@@ -1,0 +1,11 @@
+.btn,button,input[type=submit]{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:9px;background:var(--primary);color:#fff;padding:11px 18px;font:600 14px inherit;cursor:pointer;transition:background .18s,transform .18s}
+.btn:hover,button:hover,input[type=submit]:hover{background:var(--primary-dark);color:#fff;text-decoration:none;transform:translateY(-1px)}
+.btn-secondary{background:#e9eefb;color:#233b72}.btn-secondary:hover{background:#dbe5fb;color:#1c3470}
+.btn-danger{background:var(--danger)}.btn-success{background:var(--success)}
+.btn-outline{background:transparent;border:1px solid var(--border);color:var(--text)}
+.badge,.status{display:inline-block;border-radius:999px;padding:4px 10px;font-size:12px;font-weight:700;background:#e8eefc;color:#2447a5}
+.status-open{background:#e0f2fe;color:#075985}.status-in-progress{background:#fef3c7;color:#92400e}.status-resolved{background:#dcfce7;color:#166534}.status-closed{background:#e2e8f0;color:#475569}
+.alert{padding:13px 16px;border-radius:10px;margin:14px 0;background:#eff6ff;color:#1e40af;border:1px solid #bfdbfe}
+.alert-success{background:#f0fdf4;color:#166534;border-color:#bbf7d0}.alert-error{background:#fef2f2;color:#991b1b;border-color:#fecaca}
+.stat-card{background:#fff;padding:20px;border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow)}
+.stat-card strong{display:block;font-size:2rem;color:var(--primary);line-height:1.2}

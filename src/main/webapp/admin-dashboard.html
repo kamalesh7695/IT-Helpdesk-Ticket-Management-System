@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - IT Helpdesk</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f4f6f9;
+        }
+
+        header {
+            background: #263b5e;
+            color: white;
+            padding: 22px 30px;
+        }
+
+        main {
+            padding: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            max-width: 650px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+
+        a {
+            display: inline-block;
+            margin-top: 12px;
+            padding: 12px 18px;
+            background: #263b5e;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 11px 18px;
+            background: #b42318;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>IT Helpdesk - Admin Dashboard</h1>
+</header>
+
+<main>
+    <div class="card">
+        <h2>Welcome, Admin</h2>
+
+        <p>Manage employee support tickets from this dashboard.</p>
+
+        <a href="admin/tickets">View and Manage All Tickets</a>
+
+        <form method="post" action="admin/logout">
+            <button type="submit">Logout</button>
+        </form>
+    </div>
+</main>
+
+</body>
+</html>

@@ -1,0 +1,11 @@
+/* Employee-facing pages */
+.employee-welcome { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; }
+.employee-shortcuts { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 1rem; }
+.shortcut-card { display: flex; flex-direction: column; gap: .55rem; padding: 1.1rem; border: 1px solid var(--border-color, #e5e7eb); border-radius: 1rem; background: var(--surface-color, #fff); text-decoration: none; color: inherit; transition: transform .18s ease, box-shadow .18s ease; }
+.shortcut-card:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(15, 23, 42, .08); }
+.shortcut-card p { margin: 0; color: var(--text-secondary, #64748b); line-height: 1.5; }
+.employee-help-content { max-width: 850px; line-height: 1.75; }
+.faq-list { display: grid; gap: .75rem; }
+.faq-item { padding: 1rem; border: 1px solid var(--border-color, #e5e7eb); border-radius: .8rem; background: var(--surface-color, #fff); }
+.faq-item h3 { margin: 0 0 .4rem; font-size: 1rem; }
+.faq-item p { margin: 0; color: var(--text-secondary, #64748b); }

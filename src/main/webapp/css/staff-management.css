@@ -1,0 +1,11 @@
+/* Support staff management */
+.staff-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1rem; }
+.staff-card { padding: 1.1rem; border: 1px solid var(--border-color, #e5e7eb); border-radius: 1rem; background: var(--surface-color, #fff); }
+.staff-card-header { display: flex; align-items: center; gap: .75rem; margin-bottom: .8rem; }
+.staff-avatar { width: 2.8rem; height: 2.8rem; flex: 0 0 auto; display: grid; place-items: center; border-radius: 50%; background: #dbeafe; color: #1e40af; font-weight: 800; }
+.staff-card h3 { margin: 0; font-size: 1rem; }
+.staff-card p { margin: .2rem 0 0; color: var(--text-secondary, #64748b); font-size: .85rem; }
+.staff-card-actions { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1rem; }
+.staff-availability { display: inline-flex; align-items: center; gap: .35rem; font-size: .8rem; font-weight: 700; }
+.staff-availability::before { content: ""; width: .5rem; height: .5rem; border-radius: 50%; background: #16a34a; }
+.staff-availability.is-unavailable::before { background: #94a3b8; }

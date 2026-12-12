@@ -1,0 +1,6 @@
+/* Employee feedback and complaint forms */
+.feedback-rating { display: flex; flex-wrap: wrap; gap: .55rem; }
+.feedback-rating label { display: inline-flex; align-items: center; gap: .35rem; padding: .5rem .75rem; border: 1px solid var(--border-color, #cbd5e1); border-radius: 999px; cursor: pointer; }
+.feedback-rating label:has(input:checked) { border-color: var(--primary-color, #2563eb); background: #eff6ff; color: #1d4ed8; }
+.feedback-rating input { accent-color: var(--primary-color, #2563eb); }
+.complaint-reference { padding: .8rem 1rem; border-left: 4px solid #d97706; border-radius: .4rem; background: #fffbeb; color: #78350f; }

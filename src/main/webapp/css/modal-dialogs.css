@@ -1,0 +1,8 @@
+/* Modal-like dialog content when a dialog element is used */
+dialog { max-width: min(92vw, 560px); width: 100%; padding: 0; border: 1px solid var(--border-color, #dbe2ea); border-radius: 1rem; box-shadow: 0 24px 70px rgba(15, 23, 42, .22); }
+dialog::backdrop { background: rgba(15, 23, 42, .55); backdrop-filter: blur(2px); }
+.dialog-header, .dialog-body, .dialog-footer { padding: 1rem 1.2rem; }
+.dialog-header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; border-bottom: 1px solid var(--border-color, #e5e7eb); }
+.dialog-header h2 { margin: 0; font-size: 1.1rem; }
+.dialog-body { line-height: 1.6; }
+.dialog-footer { display: flex; justify-content: flex-end; flex-wrap: wrap; gap: .6rem; border-top: 1px solid var(--border-color, #e5e7eb); }

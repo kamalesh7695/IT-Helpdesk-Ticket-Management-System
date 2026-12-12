@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reports - IT Helpdesk</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="card">
+        <h1>IT Helpdesk Reports</h1>
+        <p>Monitor ticket statistics and support team performance.</p>
+    </div>
+
+    <div class="card">
+        <h2>Ticket Statistics</h2>
+
+        <p><strong>Total Tickets:</strong> 120</p>
+        <p><strong>Open Tickets:</strong> 25</p>
+        <p><strong>In Progress Tickets:</strong> 35</p>
+        <p><strong>Resolved Tickets:</strong> 45</p>
+        <p><strong>Closed Tickets:</strong> 15</p>
+    </div>
+
+    <div class="card">
+        <h2>Priority Statistics</h2>
+
+        <p><strong>Low Priority:</strong> 20</p>
+        <p><strong>Medium Priority:</strong> 50</p>
+        <p><strong>High Priority:</strong> 35</p>
+        <p><strong>Urgent Priority:</strong> 15</p>
+    </div>
+
+    <div class="card">
+        <h2>Support Team Workload</h2>
+
+        <p><strong>Rahul Sharma:</strong> 12 Assigned Tickets</p>
+        <p><strong>Priya Sharma:</strong> 18 Assigned Tickets</p>
+    </div>
+
+    <div class="card">
+        <h2>Generate Report</h2>
+
+        <form action="admin/reports" method="GET">
+
+            <div class="form-group">
+                <label for="reportType">Report Type</label>
+                <select id="reportType" name="reportType" required>
+                    <option value="">Select Report</option>
+                    <option value="STATUS">Ticket Status Report</option>
+                    <option value="PRIORITY">Ticket Priority Report</option>
+                    <option value="STAFF">Staff Workload Report</option>
+                </select>
+            </div>
+
+            <button type="submit" class="btn">
+                Generate Report
+            </button>
+
+        </form>
+    </div>
+
+    <div class="card">
+        <a href="admin-dashboard.html">Back to Admin Dashboard</a>
+    </div>
+
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

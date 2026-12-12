@@ -1,0 +1,11 @@
+/* Reports and analytics layouts */
+.report-toolbar { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: .8rem; padding: 1rem; border: 1px solid var(--border-color, #e5e7eb); border-radius: .9rem; background: var(--surface-color, #fff); }
+.report-filters { display: flex; flex-wrap: wrap; gap: .7rem; align-items: end; }
+.report-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.report-panel { min-width: 0; padding: 1rem; border: 1px solid var(--border-color, #e5e7eb); border-radius: .9rem; background: var(--surface-color, #fff); }
+.report-panel h2, .report-panel h3 { margin-top: 0; }
+.report-visual-placeholder { min-height: 220px; display: grid; place-items: center; padding: 1rem; border-radius: .7rem; background: #f8fafc; color: #64748b; text-align: center; }
+.report-kpi { display: grid; gap: .25rem; }
+.report-kpi strong { font-size: 1.7rem; }
+.report-kpi span { color: var(--text-secondary, #64748b); font-size: .82rem; }
+@media (max-width: 760px) { .report-grid { grid-template-columns: 1fr; } }

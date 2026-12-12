@@ -1,0 +1,7 @@
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 22px;background:#fff;border-bottom:1px solid var(--border)}
+.navbar-brand{font-size:1.15rem;font-weight:800;color:var(--text)}
+.navbar-links{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.navbar-links a{font-weight:600;color:#475569}
+.navbar-links a:hover,.navbar-links a.active{color:var(--primary)}
+.breadcrumb{display:flex;gap:8px;flex-wrap:wrap;color:var(--muted);font-size:13px;margin:0 0 18px}
+.breadcrumb a{color:var(--primary)}

@@ -1,0 +1,10 @@
+/* Final spacing and alignment utilities */
+.section-heading { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .6rem; margin-bottom: .85rem; }
+.section-heading h2, .section-heading h3 { margin: 0; }
+.surface-card { padding: 1.1rem; border: 1px solid var(--border-color, #e5e7eb); border-radius: var(--radius-card, 1rem); background: var(--surface-color, #fff); box-shadow: var(--shadow-card, 0 5px 18px rgba(15, 23, 42, .04)); }
+.muted-text { color: var(--text-secondary, #64748b); }
+.break-word { overflow-wrap: anywhere; }
+.stack-sm { display: grid; gap: .5rem; }
+.stack-md { display: grid; gap: 1rem; }
+.stack-lg { display: grid; gap: 1.5rem; }
+.inline-actions { display: inline-flex; flex-wrap: wrap; align-items: center; gap: .5rem; }

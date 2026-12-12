@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ticket Feedback | IT Helpdesk</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="container">
+    <header><p>Employee Portal</p></header>
+    <section class="card">
+      <h1>Provide Ticket Feedback</h1>
+<form action="ticket/feedback" method="post">
+  <label>Ticket ID <input name="ticketId" type="number" min="1" required></label>
+  <label>Rating <select name="rating" required><option value="">Choose rating</option><option value="5">Excellent</option><option value="4">Good</option><option value="3">Average</option><option value="2">Poor</option><option value="1">Very poor</option></select></label>
+  <label>Comments <textarea name="comments" rows="5"></textarea></label>
+  <button type="submit">Submit Feedback</button>
+</form>
+<p><a href="my-tickets.html">Back to My Tickets</a></p>
+    </section>
+  </main>
+  <script src="js/script.js"></script>
+</body>
+</html>

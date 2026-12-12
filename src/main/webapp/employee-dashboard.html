@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Employee Dashboard - IT Helpdesk</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="card">
+
+        <h1>Employee Dashboard</h1>
+
+        <p>Welcome to the IT Helpdesk Portal!</p>
+
+        <p>Manage your IT support requests from here.</p>
+
+    </div>
+
+    <div class="card">
+
+        <h2>Ticket Management</h2>
+
+        <div class="form-group">
+
+            <a href="create-ticket.html" class="btn">
+                Create New Ticket
+            </a>
+
+        </div>
+
+        <div class="form-group">
+
+            <a href="employee/tickets" class="btn">
+                View My Tickets
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="card">
+
+        <h2>Account</h2>
+
+        <div class="form-group">
+
+            <a href="employee-profile.html" class="btn">
+                My Profile
+            </a>
+
+        </div>
+
+        <div class="form-group">
+
+            <a href="employee/logout"
+               class="btn"
+               onclick="return confirmAction('Are you sure you want to logout?')">
+                Logout
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact IT Support | IT Helpdesk</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="container">
+    <header><p>Employee Portal</p></header>
+    <section class="card">
+      <h1>Contact IT Support</h1>
+<p>Use this form for general enquiries that are not already covered by a ticket.</p>
+<form action="employee/contact-support" method="post">
+  <label>Subject <input name="subject" type="text" required></label>
+  <label>Your email <input name="email" type="email" required></label>
+  <label>Message <textarea name="message" rows="6" required></textarea></label>
+  <button type="submit">Send Message</button>
+</form>
+<p><a href="employee-dashboard.html">Back to Dashboard</a></p>
+    </section>
+  </main>
+  <script src="js/script.js"></script>
+</body>
+</html>

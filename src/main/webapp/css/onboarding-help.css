@@ -1,0 +1,7 @@
+/* Help guides and onboarding steps */
+.guide-steps { counter-reset: guide; display: grid; gap: .85rem; }
+.guide-step { position: relative; padding: .9rem .9rem .9rem 3.2rem; border: 1px solid var(--border-color, #e5e7eb); border-radius: .8rem; background: var(--surface-color, #fff); }
+.guide-step::before { counter-increment: guide; content: counter(guide); position: absolute; left: .85rem; top: .85rem; width: 1.65rem; height: 1.65rem; display: grid; place-items: center; border-radius: 50%; background: #dbeafe; color: #1d4ed8; font-weight: 800; }
+.guide-step h3 { margin: 0 0 .3rem; font-size: .95rem; }
+.guide-step p { margin: 0; color: var(--text-secondary, #64748b); line-height: 1.55; }
+.help-contact-card { padding: 1rem; border-radius: .9rem; background: #eff6ff; color: #1e3a8a; }

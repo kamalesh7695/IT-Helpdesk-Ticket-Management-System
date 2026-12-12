@@ -1,0 +1,10 @@
+/* Admin-facing pages */
+.admin-page-header { display: flex; align-items: flex-start; justify-content: space-between; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.25rem; }
+.admin-page-header h1 { margin: 0; }
+.admin-action-group { display: flex; flex-wrap: wrap; gap: .6rem; }
+.admin-summary-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 1rem; }
+.admin-summary-card { padding: 1rem; border: 1px solid var(--border-color, #e5e7eb); border-radius: .9rem; background: var(--surface-color, #fff); }
+.admin-summary-card .summary-label { color: var(--text-secondary, #64748b); font-size: .82rem; }
+.admin-summary-card .summary-value { display: block; margin-top: .35rem; font-size: 1.65rem; font-weight: 800; }
+.admin-content-section { margin-top: 1.5rem; }
+.admin-empty-state { padding: 2.5rem 1rem; text-align: center; color: var(--text-secondary, #64748b); border: 1px dashed var(--border-color, #cbd5e1); border-radius: 1rem; }

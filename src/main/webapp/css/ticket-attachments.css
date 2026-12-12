@@ -1,0 +1,7 @@
+/* Ticket attachment lists */
+.attachment-list { display: grid; gap: .55rem; }
+.attachment-item { display: flex; align-items: center; justify-content: space-between; gap: .75rem; padding: .7rem .85rem; border: 1px solid var(--border-color, #e5e7eb); border-radius: .7rem; background: var(--surface-color, #fff); }
+.attachment-main { min-width: 0; display: flex; align-items: center; gap: .6rem; }
+.attachment-name { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 650; }
+.attachment-meta { color: var(--text-secondary, #64748b); font-size: .75rem; }
+.attachment-icon { flex: 0 0 auto; width: 2rem; height: 2rem; display: grid; place-items: center; border-radius: .5rem; background: #eff6ff; color: #1d4ed8; }

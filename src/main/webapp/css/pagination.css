@@ -1,0 +1,4 @@
+.pagination{display:flex;align-items:center;justify-content:center;gap:7px;flex-wrap:wrap;margin:22px 0}
+.pagination a,.pagination span{min-width:36px;padding:8px 11px;text-align:center;border:1px solid var(--border);border-radius:8px;background:#fff;color:var(--text)}
+.pagination a:hover,.pagination .current{background:var(--primary);border-color:var(--primary);color:#fff;text-decoration:none}
+.pagination .disabled{opacity:.45;pointer-events:none}

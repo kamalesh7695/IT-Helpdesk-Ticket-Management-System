@@ -1,0 +1,8 @@
+/* Inline alerts and system banners */
+.alert { display: flex; align-items: flex-start; gap: .7rem; padding: .85rem 1rem; border: 1px solid transparent; border-radius: .75rem; line-height: 1.55; }
+.alert p { margin: 0; }
+.alert-info { color: #1e40af; background: #eff6ff; border-color: #bfdbfe; }
+.alert-success { color: #166534; background: #f0fdf4; border-color: #bbf7d0; }
+.alert-warning { color: #92400e; background: #fffbeb; border-color: #fde68a; }
+.alert-danger { color: #991b1b; background: #fef2f2; border-color: #fecaca; }
+.system-banner { padding: .65rem 1rem; text-align: center; color: #78350f; background: #fef3c7; font-size: .88rem; font-weight: 650; }

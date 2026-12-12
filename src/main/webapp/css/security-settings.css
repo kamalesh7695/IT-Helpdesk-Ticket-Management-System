@@ -1,0 +1,11 @@
+/* Password, account security and settings screens */
+.security-section { padding: 1.1rem; border: 1px solid var(--border-color, #e5e7eb); border-radius: .9rem; background: var(--surface-color, #fff); }
+.security-section + .security-section { margin-top: 1rem; }
+.security-section h2 { margin-top: 0; font-size: 1.05rem; }
+.security-notice { padding: .8rem 1rem; border-radius: .7rem; color: #1e40af; background: #dbeafe; line-height: 1.55; }
+.security-notice.warning { color: #92400e; background: #fef3c7; }
+.password-strength { height: .45rem; overflow: hidden; border-radius: 999px; background: #e5e7eb; }
+.password-strength span { display: block; width: 0; height: 100%; background: #16a34a; transition: width .2s ease; }
+.settings-list { display: grid; gap: .75rem; }
+.settings-row { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: .8rem 0; border-bottom: 1px solid var(--border-color, #e5e7eb); }
+.settings-row:last-child { border-bottom: 0; }

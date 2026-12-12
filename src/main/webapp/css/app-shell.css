@@ -1,0 +1,9 @@
+/* Application shell and page containers */
+.app-shell { min-height: 100vh; display: flex; flex-direction: column; }
+.app-main { width: min(100% - 2rem, 1240px); margin: 0 auto; padding: 1.5rem 0 2.5rem; flex: 1; }
+.page-heading { margin-bottom: 1.25rem; }
+.page-heading h1 { margin: 0 0 .35rem; font-size: clamp(1.45rem, 3vw, 2rem); }
+.page-heading p { margin: 0; color: var(--text-secondary, #64748b); }
+.content-stack { display: grid; gap: 1rem; }
+.content-two-column { display: grid; grid-template-columns: minmax(0, 2fr) minmax(250px, 1fr); gap: 1rem; align-items: start; }
+@media (max-width: 780px) { .content-two-column { grid-template-columns: 1fr; } .app-main { width: min(100% - 1.25rem, 1240px); } }

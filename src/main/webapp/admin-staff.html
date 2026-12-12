@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Support Staff - IT Helpdesk</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="card">
+        <h1>Support Staff Management</h1>
+        <p>Manage IT support team accounts and responsibilities.</p>
+    </div>
+
+    <div class="card">
+        <h2>Register New Support Staff</h2>
+
+        <form action="admin/staff/create"
+              method="POST"
+              onsubmit="return validateForm(this)">
+
+            <div class="form-group">
+                <label for="fullName">Full Name</label>
+                <input type="text"
+                       id="fullName"
+                       name="fullName"
+                       placeholder="Enter full name"
+                       required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email"
+                       id="email"
+                       name="email"
+                       placeholder="Enter email address"
+                       required>
+            </div>
+
+            <div class="form-group">
+                <label for="password">Temporary Password</label>
+                <input type="password"
+                       id="password"
+                       name="password"
+                       minlength="8"
+                       placeholder="Minimum 8 characters"
+                       required>
+            </div>
+
+            <div class="form-group">
+                <label for="role">Role</label>
+                <select id="role" name="role" required>
+                    <option value="SUPPORT_STAFF">Support Staff</option>
+                    <option value="ADMIN">Administrator</option>
+                </select>
+            </div>
+
+            <button type="submit" class="btn">
+                Create Staff Account
+            </button>
+
+        </form>
+    </div>
+
+    <div class="card">
+        <h2>Existing Support Staff</h2>
+
+        <p><strong>Admin ID:</strong> 1</p>
+        <p><strong>Name:</strong> Rahul Sharma</p>
+        <p><strong>Email:</strong> rahul@example.com</p>
+        <p><strong>Role:</strong> SUPPORT_STAFF</p>
+        <p><strong>Status:</strong> ACTIVE</p>
+
+        <hr>
+
+        <p><strong>Admin ID:</strong> 21</p>
+        <p><strong>Name:</strong> Priya Sharma</p>
+        <p><strong>Email:</strong> priya@example.com</p>
+        <p><strong>Role:</strong> SUPPORT_STAFF</p>
+        <p><strong>Status:</strong> ACTIVE</p>
+    </div>
+
+    <div class="card">
+        <a href="admin-dashboard.html">Back to Admin Dashboard</a>
+    </div>
+
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

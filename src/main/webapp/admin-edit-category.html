@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Edit Ticket Category | IT Helpdesk</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="container">
+    <header><p>Admin Portal</p></header>
+    <section class="card">
+      <h1>Edit Ticket Category</h1>
+<form action="admin/category/update" method="post">
+  <input type="hidden" name="categoryId" value="">
+  <label>Category name <input name="categoryName" type="text" required></label>
+  <label>Description <textarea name="description" rows="4"></textarea></label>
+  <label>Status
+    <select name="categoryStatus"><option value="ACTIVE">Active</option><option value="INACTIVE">Inactive</option></select>
+  </label>
+  <button type="submit">Update Category</button>
+</form>
+<p><a href="admin-categories.html">Back to Categories</a></p>
+    </section>
+  </main>
+  <script src="js/script.js"></script>
+</body>
+</html>

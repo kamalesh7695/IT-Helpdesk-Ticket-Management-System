@@ -1,0 +1,18 @@
+/* Small-screen refinements */
+@media (max-width: 640px) {
+  .admin-page-header, .employee-welcome { align-items: stretch; }
+  .admin-action-group, .form-actions { width: 100%; }
+  .admin-action-group > *, .form-actions > * { flex: 1 1 auto; }
+  .notification-entry { grid-template-columns: 2rem minmax(0, 1fr); }
+  .notification-entry time { grid-column: 2; }
+  .notification-symbol { width: 2rem; height: 2rem; }
+  .category-row { align-items: flex-start; }
+  .category-actions { width: 100%; }
+  .ticket-meta-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 420px) {
+  .ticket-meta-list { grid-template-columns: 1fr; }
+  .auth-card { border-radius: .85rem; }
+  .comment-item { grid-template-columns: 2rem minmax(0, 1fr); gap: .55rem; }
+  .comment-avatar { width: 2rem; height: 2rem; }
+}

@@ -1,0 +1,13 @@
+/* Dashboard widgets and activity panels */
+.widget-grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 1rem; }
+.widget { grid-column: span 4; min-width: 0; padding: 1rem; border: 1px solid var(--border-color, #e5e7eb); border-radius: .9rem; background: var(--surface-color, #fff); }
+.widget.span-6 { grid-column: span 6; }
+.widget.span-8 { grid-column: span 8; }
+.widget.span-12 { grid-column: span 12; }
+.widget-title { margin: 0 0 .8rem; font-size: .98rem; }
+.activity-list { display: grid; gap: .75rem; }
+.activity-item { display: flex; align-items: flex-start; gap: .65rem; }
+.activity-item p { margin: 0; line-height: 1.45; }
+.activity-item small { display: block; margin-top: .2rem; color: var(--text-secondary, #64748b); }
+@media (max-width: 850px) { .widget, .widget.span-6, .widget.span-8 { grid-column: span 6; } }
+@media (max-width: 560px) { .widget, .widget.span-6, .widget.span-8, .widget.span-12 { grid-column: 1 / -1; } }

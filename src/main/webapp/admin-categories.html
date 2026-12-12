@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Categories - IT Helpdesk</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="card">
+        <h1>Ticket Category Management</h1>
+        <p>Manage the categories used when employees submit support tickets.</p>
+    </div>
+
+    <div class="card">
+        <h2>Add New Category</h2>
+
+        <form action="admin/category/create"
+              method="POST"
+              onsubmit="return validateForm(this)">
+
+            <div class="form-group">
+                <label for="categoryName">Category Name</label>
+                <input type="text"
+                       id="categoryName"
+                       name="categoryName"
+                       maxlength="100"
+                       placeholder="Enter category name"
+                       required>
+            </div>
+
+            <div class="form-group">
+                <label for="description">Description</label>
+                <textarea id="description"
+                          name="description"
+                          rows="4"
+                          maxlength="255"
+                          placeholder="Describe this category"
+                          required></textarea>
+            </div>
+
+            <button type="submit" class="btn">
+                Add Category
+            </button>
+
+        </form>
+    </div>
+
+    <div class="card">
+        <h2>Existing Categories</h2>
+
+        <p><strong>ID 1:</strong> Hardware</p>
+        <p>Laptop, desktop, keyboard, mouse and monitor issues.</p>
+        <p><strong>Status:</strong> ACTIVE</p>
+
+        <hr>
+
+        <p><strong>ID 2:</strong> Software</p>
+        <p>Software installation, application errors and updates.</p>
+        <p><strong>Status:</strong> ACTIVE</p>
+
+        <hr>
+
+        <p><strong>ID 3:</strong> Network</p>
+        <p>Internet, Wi-Fi and network connectivity issues.</p>
+        <p><strong>Status:</strong> ACTIVE</p>
+
+        <hr>
+
+        <p><strong>ID 4:</strong> Access Issues</p>
+        <p>Login, password and account access problems.</p>
+        <p><strong>Status:</strong> ACTIVE</p>
+
+        <hr>
+
+        <p><strong>ID 5:</strong> Other</p>
+        <p>Other IT-related problems.</p>
+        <p><strong>Status:</strong> ACTIVE</p>
+    </div>
+
+    <div class="card">
+        <a href="admin-dashboard.html">Back to Admin Dashboard</a>
+    </div>
+
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

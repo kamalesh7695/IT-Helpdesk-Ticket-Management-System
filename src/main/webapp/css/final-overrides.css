@@ -1,0 +1,8 @@
+/* Small safe overrides for consistent appearance */
+img, video { max-width: 100%; height: auto; }
+button, input, select, textarea { font: inherit; }
+button, [role="button"] { cursor: pointer; }
+button:disabled, input:disabled, select:disabled, textarea:disabled { cursor: not-allowed; opacity: .6; }
+hr { border: 0; border-top: 1px solid var(--border-color, #e5e7eb); margin: 1.25rem 0; }
+pre, code { overflow-wrap: anywhere; }
+table { max-width: 100%; }

@@ -1,0 +1,7 @@
+/* Search bars and advanced filter panels */
+.search-panel { display: flex; flex-wrap: wrap; align-items: end; gap: .7rem; padding: 1rem; border: 1px solid var(--border-color, #e5e7eb); border-radius: .9rem; background: var(--surface-color, #fff); }
+.search-field { flex: 1 1 220px; min-width: 0; }
+.search-field label { display: block; margin-bottom: .35rem; font-size: .82rem; font-weight: 700; }
+.search-field input, .search-field select { width: 100%; }
+.filter-chips { display: flex; flex-wrap: wrap; gap: .45rem; }
+.filter-chip { display: inline-flex; align-items: center; padding: .3rem .65rem; border-radius: 999px; background: #f1f5f9; color: #334155; font-size: .8rem; }

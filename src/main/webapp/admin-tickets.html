@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Tickets - IT Helpdesk</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="card">
+        <h1>All Support Tickets</h1>
+        <p>View and manage IT support requests submitted by employees.</p>
+    </div>
+
+    <div class="card">
+        <h2>Search Tickets</h2>
+
+        <form action="admin/tickets" method="GET">
+
+            <div class="form-group">
+                <label for="ticketId">Ticket ID</label>
+                <input type="number"
+                       id="ticketId"
+                       name="ticketId"
+                       placeholder="Enter Ticket ID">
+            </div>
+
+            <div class="form-group">
+                <label for="status">Ticket Status</label>
+                <select id="status" name="status">
+                    <option value="">All Statuses</option>
+                    <option value="OPEN">OPEN</option>
+                    <option value="IN_PROGRESS">IN_PROGRESS</option>
+                    <option value="RESOLVED">RESOLVED</option>
+                    <option value="CLOSED">CLOSED</option>
+                </select>
+            </div>
+
+            <button type="submit" class="btn">Search</button>
+
+        </form>
+    </div>
+
+    <div class="card">
+        <h2>Ticket List</h2>
+
+        <p><strong>Ticket ID:</strong> 1</p>
+        <p><strong>Employee:</strong> Arun Kumar</p>
+        <p><strong>Subject:</strong> Laptop keyboard not working</p>
+        <p><strong>Category:</strong> Hardware</p>
+        <p><strong>Priority:</strong> HIGH</p>
+        <p><strong>Status:</strong> IN_PROGRESS</p>
+        <p><strong>Assigned To:</strong> Priya Sharma</p>
+
+        <a href="admin-ticket-details.html?ticketId=1" class="btn">
+            Manage Ticket
+        </a>
+    </div>
+
+    <div class="card">
+        <a href="admin-dashboard.html">Back to Admin Dashboard</a>
+    </div>
+
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

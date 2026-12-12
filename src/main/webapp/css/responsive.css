@@ -1,0 +1,2 @@
+@media(max-width:850px){.app-shell{grid-template-columns:1fr}.sidebar{padding:16px}.sidebar nav{display:flex;gap:6px;overflow-x:auto}.sidebar a{white-space:nowrap}.main-content{padding:20px}.page-header{align-items:flex-start;flex-direction:column}}
+@media(max-width:600px){.container,.page-container{width:calc(100% - 24px);margin:18px auto}.card,.panel{padding:18px}.main-content{padding:14px}.section-header,.topbar{align-items:flex-start;flex-direction:column}.auth-card{padding:24px}.btn,button{max-width:100%}th,td{padding:10px;font-size:13px}}

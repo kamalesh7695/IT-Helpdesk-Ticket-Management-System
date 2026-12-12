@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Ticket - IT Helpdesk</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="card">
+        <h1>Manage Support Ticket</h1>
+        <p>View ticket information and update its progress.</p>
+    </div>
+
+    <div class="card">
+        <h2>Ticket Information</h2>
+
+        <p><strong>Ticket ID:</strong> 1</p>
+        <p><strong>Employee:</strong> Arun Kumar</p>
+        <p><strong>Email:</strong> arun@example.com</p>
+        <p><strong>Subject:</strong> Laptop keyboard not working</p>
+        <p><strong>Category:</strong> Hardware</p>
+        <p><strong>Description:</strong> Some keys on my laptop keyboard are not working properly.</p>
+        <p><strong>Created Date:</strong> Sample ticket</p>
+    </div>
+
+    <div class="card">
+        <h2>Update Ticket</h2>
+
+        <form action="admin/ticket/update"
+              method="POST"
+              onsubmit="return validateForm(this)">
+
+            <input type="hidden" name="ticketId" value="1">
+
+            <div class="form-group">
+                <label for="priority">Priority</label>
+                <select id="priority" name="priority" required>
+                    <option value="LOW">Low</option>
+                    <option value="MEDIUM">Medium</option>
+                    <option value="HIGH" selected>High</option>
+                    <option value="URGENT">Urgent</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="status">Ticket Status</label>
+                <select id="status" name="status" required>
+                    <option value="OPEN">Open</option>
+                    <option value="IN_PROGRESS" selected>In Progress</option>
+                    <option value="RESOLVED">Resolved</option>
+                    <option value="CLOSED">Closed</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="assignedAdminId">Assign Support Staff</label>
+                <select id="assignedAdminId"
+                        name="assignedAdminId"
+                        required>
+                    <option value="">Select Support Staff</option>
+                    <option value="1">Rahul Sharma</option>
+                    <option value="21" selected>Priya Sharma</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="changeNote">Update Note</label>
+                <textarea id="changeNote"
+                          name="changeNote"
+                          rows="4"
+                          placeholder="Explain the changes made..."
+                          required></textarea>
+            </div>
+
+            <button type="submit" class="btn">
+                Update Ticket
+            </button>
+
+        </form>
+    </div>
+
+    <div class="card">
+        <h2>Send Comment to Employee</h2>
+
+        <form action="ticket/comment"
+              method="POST"
+              onsubmit="return validateForm(this)">
+
+            <input type="hidden" name="ticketId" value="1">
+
+            <div class="form-group">
+                <label for="commentText">Comment</label>
+                <textarea id="commentText"
+                          name="commentText"
+                          rows="4"
+                          placeholder="Write a message to the employee..."
+                          required></textarea>
+            </div>
+
+            <button type="submit" class="btn">
+                Send Comment
+            </button>
+
+        </form>
+    </div>
+
+    <div class="card">
+        <a href="admin-tickets.html">Back to All Tickets</a>
+        <br><br>
+        <a href="admin-dashboard.html">Back to Dashboard</a>
+    </div>
+
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

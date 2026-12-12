@@ -1,0 +1,5 @@
+.report-toolbar{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;margin:18px 0}
+.report-summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px}
+.report-summary .stat-card{min-height:112px}
+.progress{height:9px;background:#e8edf5;border-radius:99px;overflow:hidden;margin:8px 0}
+.progress>span{display:block;height:100%;background:var(--primary);border-radius:99px}

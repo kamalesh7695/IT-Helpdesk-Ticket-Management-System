@@ -1,0 +1,9 @@
+/* Simple schedule and due-date displays */
+.schedule-list { display: grid; gap: .65rem; }
+.schedule-item { display: grid; grid-template-columns: 4.5rem minmax(0, 1fr); gap: .8rem; align-items: start; padding: .75rem; border: 1px solid var(--border-color, #e5e7eb); border-radius: .75rem; }
+.schedule-date { color: var(--primary-color, #2563eb); font-weight: 800; text-align: center; }
+.schedule-date small { display: block; color: var(--text-secondary, #64748b); font-size: .7rem; text-transform: uppercase; }
+.schedule-item h3 { margin: 0 0 .2rem; font-size: .92rem; }
+.schedule-item p { margin: 0; color: var(--text-secondary, #64748b); font-size: .82rem; }
+.due-date-overdue { color: #b91c1c; font-weight: 750; }
+.due-date-upcoming { color: #a16207; font-weight: 700; }

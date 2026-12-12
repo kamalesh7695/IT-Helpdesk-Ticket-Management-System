@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Edit Admin Profile | IT Helpdesk</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="container">
+    <header><p>Admin Portal</p></header>
+    <section class="card">
+      <h1>Edit Admin Profile</h1>
+<form action="admin/profile/update" method="post">
+  <label>Full name <input name="fullName" type="text" value="Rahul Sharma" required></label>
+  <label>Email <input name="email" type="email" value="rahul@example.com" required></label>
+  <button type="submit">Save Changes</button>
+</form>
+<p><a href="admin-profile.html">Back to Profile</a></p>
+    </section>
+  </main>
+  <script src="js/script.js"></script>
+</body>
+</html>

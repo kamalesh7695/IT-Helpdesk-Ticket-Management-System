@@ -1,0 +1,10 @@
+/* Ticket detail page */
+.ticket-detail-grid { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(260px, 1fr); gap: 1.25rem; align-items: start; }
+.ticket-detail-card, .ticket-meta-card { background: var(--surface-color, #fff); border: 1px solid var(--border-color, #e5e7eb); border-radius: 1rem; padding: 1.25rem; }
+.ticket-subject { margin: 0 0 .5rem; font-size: clamp(1.35rem, 2vw, 1.8rem); line-height: 1.25; }
+.ticket-description { color: var(--text-secondary, #64748b); line-height: 1.75; white-space: pre-wrap; overflow-wrap: anywhere; }
+.ticket-meta-list { display: grid; gap: .85rem; margin: 0; }
+.ticket-meta-list div { display: grid; gap: .2rem; }
+.ticket-meta-list dt { color: var(--text-secondary, #64748b); font-size: .78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; }
+.ticket-meta-list dd { margin: 0; font-weight: 600; overflow-wrap: anywhere; }
+@media (max-width: 800px) { .ticket-detail-grid { grid-template-columns: 1fr; } }

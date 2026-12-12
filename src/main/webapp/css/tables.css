@@ -1,0 +1,7 @@
+table{width:100%;border-collapse:collapse;background:#fff;margin:16px 0;border-radius:10px;overflow:hidden}
+th,td{text-align:left;padding:13px 15px;border-bottom:1px solid var(--border);vertical-align:top}
+th{background:#f1f5fb;color:#334155;font-size:13px;text-transform:uppercase;letter-spacing:.03em}
+tr:last-child td{border-bottom:0}
+tbody tr:hover{background:#f8faff}
+.table-wrap{width:100%;overflow-x:auto;border:1px solid var(--border);border-radius:12px}
+.table-wrap table{margin:0;min-width:620px}

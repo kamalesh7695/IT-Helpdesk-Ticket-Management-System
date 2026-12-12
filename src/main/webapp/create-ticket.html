@@ -1,0 +1,197 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Create Ticket - IT Helpdesk</title>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+  <div class="card">
+
+    <h1>Create New Ticket</h1>
+
+    <p>
+      Describe your IT problem. Our support team will assist you.
+    </p>
+
+    <div id="message"></div>
+
+    <form action="employee/ticket/create"
+          method="POST"
+          onsubmit="return validateForm(this)">
+
+      <div class="form-group">
+
+        <label for="subject">Ticket Subject</label>
+
+        <input type="text"
+               id="subject"
+               name="subject"
+               maxlength="200"
+               placeholder="Example: Laptop keyboard not working"
+               required>
+
+      </div>
+
+      <div class="form-group">
+
+        <label for="categoryId">Problem Category</label>
+
+        <select id="categoryId"
+                name="categoryId"
+                required>
+
+          <option value="">Loading categories...</option>
+
+        </select>
+
+      </div>
+
+      <div class="form-group">
+
+        <label for="priority">Priority</label>
+
+        <select id="priority"
+                name="priority"
+                required>
+
+          <option value="">Select Priority</option>
+
+          <option value="LOW">Low</option>
+
+          <option value="MEDIUM" selected>
+            Medium
+          </option>
+
+          <option value="HIGH">High</option>
+
+        </select>
+
+      </div>
+
+      <div class="form-group">
+
+        <label for="description">
+          Problem Description
+        </label>
+
+        <textarea id="description"
+                  name="description"
+                  rows="6"
+                  placeholder="Explain your IT problem in detail..."
+                  required></textarea>
+
+      </div>
+
+      <button type="submit" class="btn">
+        Submit Ticket
+      </button>
+
+    </form>
+
+    <br>
+
+    <a href="employee-dashboard.html">
+      Back to Dashboard
+    </a>
+
+  </div>
+
+</div>
+
+<script src="js/script.js"></script>
+
+<script>
+
+  document.addEventListener("DOMContentLoaded", function () {
+
+    const categorySelect =
+            document.getElementById("categoryId");
+
+    const message =
+            document.getElementById("message");
+
+    // Show successful ticket creation message.
+    const params = new URLSearchParams(window.location.search);
+
+    if (params.get("success") === "created") {
+      message.textContent = "Ticket created successfully!";
+      message.style.color = "green";
+      window.history.replaceState(
+              {},
+              document.title,
+              window.location.pathname
+      );
+    }
+
+    // Load active categories from Oracle through the servlet.
+    fetch("ticket/categories")
+            .then(response => {
+
+              if (!response.ok) {
+                throw new Error("Unable to load categories.");
+              }
+
+              return response.text();
+            })
+            .then(data => {
+
+              categorySelect.innerHTML =
+                      '<option value="">Select Category</option>';
+
+              const lines = data.trim().split(/\r?\n/);
+
+              lines.forEach(line => {
+
+                if (!line.trim()) {
+                  return;
+                }
+
+                const parts = line.split("|");
+
+                if (parts.length < 2) {
+                  return;
+                }
+
+                const option = document.createElement("option");
+
+                option.value = parts[0].trim();
+                option.textContent = parts.slice(1).join("|").trim();
+
+                categorySelect.appendChild(option);
+              });
+
+              if (categorySelect.options.length === 1) {
+                categorySelect.innerHTML =
+                        '<option value="">No categories available</option>';
+              }
+
+            })
+            .catch(error => {
+
+              console.error(error);
+
+              categorySelect.innerHTML =
+                      '<option value="">Unable to load categories</option>';
+
+              message.textContent =
+                      "Could not load ticket categories. Please refresh the page.";
+
+              message.style.color = "red";
+            });
+
+  });
+
+</script>
+
+</body>
+</html>

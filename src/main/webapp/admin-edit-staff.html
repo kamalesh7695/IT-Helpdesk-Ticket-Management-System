@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Edit Support Staff | IT Helpdesk</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="container">
+    <header><p>Admin Portal</p></header>
+    <section class="card">
+      <h1>Edit Support Staff</h1>
+<form action="admin/staff/update" method="post">
+  <input type="hidden" name="adminId" value="">
+  <label>Full name <input name="fullName" type="text" required></label>
+  <label>Email <input name="email" type="email" required></label>
+  <label>Role <select name="role"><option value="SUPPORT_STAFF">Support Staff</option><option value="ADMIN">Admin</option></select></label>
+  <label>Account status <select name="accountStatus"><option value="ACTIVE">Active</option><option value="INACTIVE">Inactive</option></select></label>
+  <button type="submit">Save Staff Details</button>
+</form>
+<p><a href="admin-staff.html">Back to Staff</a></p>
+    </section>
+  </main>
+  <script src="js/script.js"></script>
+</body>
+</html>

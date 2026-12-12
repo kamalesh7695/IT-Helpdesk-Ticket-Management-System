@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detailed Ticket Reports | IT Helpdesk</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="container">
+    <header><p>Admin Portal</p></header>
+    <section class="card">
+      <h1>Detailed Ticket Reports</h1>
+<form action="admin/reports/details" method="get">
+  <label>From date <input name="fromDate" type="date"></label>
+  <label>To date <input name="toDate" type="date"></label>
+  <label>Status <select name="status"><option value="">All statuses</option><option>OPEN</option><option>IN_PROGRESS</option><option>RESOLVED</option><option>CLOSED</option></select></label>
+  <button type="submit">Generate Report</button>
+</form>
+<p>Report results will appear here after the reporting backend is implemented.</p>
+<p><a href="admin-reports.html">Back to Reports</a></p>
+    </section>
+  </main>
+  <script src="js/script.js"></script>
+</body>
+</html>
